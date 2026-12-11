@@ -4,7 +4,7 @@
 * 09:30 - 11:00 (ISEL - E.3.15) - available, edit with repository URL and student numbers.
 
 ## Friday, 2026-12-18
-* 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/Bolicha123/PDM-WORK-REPOSITORY.git 52565 52977
+* 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/MAlves4018/DroidMentor.git 51650 51684
 * 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/glhrm25/DroidMentor.git 52545 52673 52537
 
 ## Monday, 2026-12-21
