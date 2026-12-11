@@ -9,7 +9,7 @@
 
 ## Monday, 2026-12-21
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/fmendss/pdm_2627si 52454 52909
-* 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
+* 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/Super-Sonic-Team-Mem-Martins-Amadora/DroidMentor 52487, 52326, 52506
 
 ## Monday, 2027-01-04
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ONE-PDM-Group/PDM-Group-Project.git 53059 52551 52472 53059 52551 52472
