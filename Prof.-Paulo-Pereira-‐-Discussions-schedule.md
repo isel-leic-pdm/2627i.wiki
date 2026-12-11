@@ -23,7 +23,7 @@
 
 ## Monday, 2027-01-18
 * 09:30 - 11:00 (ISEL - G.0.08) - 52604, 52603, 52744 https://github.com/KanekoTrashBin/DroidMentor
-* 11:00 - 12:30 (ISEL - G.0.08) - 51773, edit with repository URL and student numbers.
+* 11:00 - 12:30 (ISEL - G.0.08) - 52885, 
 * 14:30 - 16:00 (ISEL - G.0.08) - 51773, 51590, edit with repository URL and student numbers.
 
 ## Tuesday, 2027-01-19
