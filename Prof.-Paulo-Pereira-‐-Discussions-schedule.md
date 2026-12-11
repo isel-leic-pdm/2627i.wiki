@@ -17,7 +17,7 @@
 * 14:30 - 16:00 (ISEL - G.0.08) - 52534, 52733, 51838 - https://github.com/Felgas0/pdm-2627-droid-mentor
 
 ## Monday, 2027-01-11
-* 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ceciliaamarino/LEIC52D-PDM-G14.git - 51511, 52529
+* 09:30 - 11:00 (ISEL - G.0.08) - free
 * 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/simao04-byte/Trabalho-PDM - 5271, 52962, 52620
 * 14:30 - 16:00 (ISEL - G.0.08) - https://github.com/MuhamadGany/isel-leic-pdm-2627-51d-kaminski (52996,52951,52770)
 
