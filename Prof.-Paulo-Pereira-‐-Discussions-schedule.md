@@ -1,7 +1,7 @@
 # Schedule for Prof. Paulo Pereira
 
 ## Monday, 2026-12-14
-* 09:30 - 11:00 (ISEL - E.3.15) - Available
+* 09:30 - 11:00 (ISEL - E.3.15) - available
 
 ## Friday, 2026-12-18
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/MAlves4018/DroidMentor.git 51650 51684
@@ -9,8 +9,8 @@
 
 ## Monday, 2026-12-21
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/fmendss/pdm_2627si 52454 52909
-* 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/Super-Sonic-Team-Mem-Martins-Amadora/DroidMentor 52487, 52326, 52506
-* 14:30 - 16:00 (ISEL - G.0.08) - 51773, 51590, 51746 https://github.com/vascogarcia2611/droidmentor-pdm.git
+* 11:00 - 12:30 (ISEL - G.0.08) - available
+* 14:30 - 16:00 (ISEL - G.0.08) - available
 
 ## Monday, 2027-01-04
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ONE-PDM-Group/PDM-Group-Project.git 53059 52551 52472
