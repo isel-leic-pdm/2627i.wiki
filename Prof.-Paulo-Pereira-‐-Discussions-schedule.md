@@ -5,7 +5,7 @@
 
 ## Friday, 2026-12-18
 * 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
-* 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
+* 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/fmendss/pdm_2627si 52454 52909
 
 ## Monday, 2026-12-21
 * 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
@@ -28,7 +28,7 @@
 
 ## Tuesday, 2027-01-19
 * 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
-* 11:00 - 12:30 (ISEL - G.0.08) - 52470, 52588
+* 11:00 - 12:30 (ISEL - G.0.08) - 52470
 * 14:30 - 16:00 (ISEL - G.0.08) - 51491
 
 ## Tuesday, 2027-01-20
