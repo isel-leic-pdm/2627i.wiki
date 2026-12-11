@@ -34,4 +34,4 @@
 ## Tuesday, 2027-01-20
 * 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 * 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
-* 14:30 - 16:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
+* 14:30 - 16:00 (ISEL - G.0.08) - 51403, edit with repository URL and student numbers.
