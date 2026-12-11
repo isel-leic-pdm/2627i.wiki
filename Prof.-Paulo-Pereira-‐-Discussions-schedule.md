@@ -27,7 +27,7 @@
 * 14:30 - 16:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 
 ## Tuesday, 2027-01-19
-* 09:30 - 11:00 (ISEL - G.0.08) - 52837
+* 09:30 - 11:00 (ISEL - G.0.08) - 52837, 52491, 52492 https://github.com/iimchicoisel/isel-leic-pdm-2627
 * 11:00 - 12:30 (ISEL - G.0.08) - 52470, 52588, 53164 https://github.com/Alcaidee/DroidMentor-da-Temu
 * 14:30 - 16:00 (ISEL - G.0.08) - 51491, 50548, 51616 https://github.com/vnCastilho/leicPDM2627i-DroidMentor
 
