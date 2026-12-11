@@ -9,7 +9,7 @@
 
 ## Monday, 2026-12-21
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/fmendss/pdm_2627si 52454 52909
-* 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/wstela/DroidMentor.git 52691.
+* 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/Bolicha123/PDM-WORK-REPOSITORY.git 52565 52977
 
 ## Monday, 2027-01-04
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ONE-PDM-Group/PDM-Group-Project.git 53059 52551 52472 53059 52551 52472
