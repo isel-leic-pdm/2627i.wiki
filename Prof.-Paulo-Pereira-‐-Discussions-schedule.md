@@ -13,7 +13,7 @@
 * 14:30 - 16:00 (ISEL - G.0.08) - 51773, 51590, 51746 https://github.com/vascogarcia2611/droidmentor-pdm.git
 
 ## Monday, 2027-01-04
-* 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ONE-PDM-Group/PDM-Group-Project.git 53059 52551 52472 53059 52551 52472
+* 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ONE-PDM-Group/PDM-Group-Project.git 53059 52551 52472
 * 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/Gmdb445/PDM_PROJECT_2627.git 51861, 51526
 * 14:30 - 16:00 (ISEL - G.0.08) - 52534, 52733, 51838 - https://github.com/Felgas0/pdm-2627-droid-mentor
 
