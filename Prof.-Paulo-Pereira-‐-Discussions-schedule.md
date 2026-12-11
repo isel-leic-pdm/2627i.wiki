@@ -24,12 +24,12 @@
 ## Monday, 2027-01-18
 * 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 * 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
-* 14:30 - 16:00 (ISEL - G.0.08) - Group 21; https://github.com/Dhruvama/PDM_LEIC52D_G21_2627; Students: 51691, 51548, 51517
+* 14:30 - 16:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 
 ## Tuesday, 2027-01-19
 * 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 * 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
-* 14:30 - 16:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
+* 14:30 - 16:00 (ISEL - G.0.08) - 51491
 
 ## Tuesday, 2027-01-20
 * 09:30 - 11:00 (ISEL - G.0.08) - 52721 52796, edit with repository URL and student numbers.
