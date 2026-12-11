@@ -30,8 +30,7 @@
 ## Tuesday, 2027-01-19
 * 09:30 - 11:00 (ISEL - G.0.08) - 52837, 52491, 52492 https://github.com/iimchicoisel/isel-leic-pdm-2627
 * 11:00 - 12:30 (ISEL - G.0.08) - 52470, 52588, 53164 https://github.com/Alcaidee/DroidMentor-da-Temu
-* 14:30 - 16:00 (ISEL - G.0.08) - 52675, 52814, 52815, https://github.com/MoisesPortugal/PDM-LEIC51D-ASSIGNMENT.git
-
+* 14:30 - 16:00 (ISEL - G.0.08) - available
 ## Tuesday, 2027-01-20
 * 09:30 - 11:00 (ISEL - G.0.08) - 52721 52796, https://github.com/Mag4Th4Go4t/DroidMentor_16
 * 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/Primyyy/leic52d-francisco-tomas-pdm 52778 53095
