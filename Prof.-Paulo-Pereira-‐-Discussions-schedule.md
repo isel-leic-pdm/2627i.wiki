@@ -28,7 +28,7 @@
 
 ## Tuesday, 2027-01-19
 * 09:30 - 11:00 (ISEL - G.0.08) - 52837
-* 11:00 - 12:30 (ISEL - G.0.08) - 52470, 52588, 53164
+* 11:00 - 12:30 (ISEL - G.0.08) - 52470, 52588, 53164 https://github.com/Alcaidee/DroidMentor-da-Temu
 * 14:30 - 16:00 (ISEL - G.0.08) - 51491, 50548, 51616 https://github.com/vnCastilho/leicPDM2627i-DroidMentor
 
 ## Tuesday, 2027-01-20
