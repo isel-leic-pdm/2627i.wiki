@@ -17,7 +17,7 @@
 * 14:30 - 16:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 
 ## Monday, 2027-01-11
-* 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
+* 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ceciliaamarino/LEIC52D-PDM-G14.git - 51511, 52529
 * 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 * 14:30 - 16:00 (ISEL - G.0.08) - https://github.com/MuhamadGany/isel-leic-pdm-2627-51d-kaminski (52996,52951,52770)
 
