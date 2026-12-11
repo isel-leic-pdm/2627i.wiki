@@ -9,11 +9,11 @@
 
 ## Monday, 2026-12-21
 * 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
-* 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/wstela/DroidMentor.git,52691.
+* 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 
 ## Monday, 2027-01-04
 * 09:30 - 11:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
-* 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
+* 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/Gmdb445/PDM_PROJECT_2627.git 51861, 51526
 * 14:30 - 16:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
 
 ## Monday, 2027-01-11
