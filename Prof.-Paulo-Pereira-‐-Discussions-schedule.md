@@ -38,5 +38,5 @@
 
 ## Tuesday, 2027-01-22
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ceciliaamarino/LEIC52D-PDM-G14.git - 51511, 52529
-* 11:00 - 12:30 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
+* 11:00 - 12:30 (ISEL - G.0.08) -https://github.com/glhrm25/DroidMentor.git 52545 52673 52537
 * 14:30 - 16:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
