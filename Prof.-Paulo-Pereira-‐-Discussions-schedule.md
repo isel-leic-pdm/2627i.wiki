@@ -14,7 +14,7 @@
 ## Monday, 2027-01-04
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ONE-PDM-Group/PDM-Group-Project.git 53059 52551 52472 53059 52551 52472
 * 11:00 - 12:30 (ISEL - G.0.08) - https://github.com/Gmdb445/PDM_PROJECT_2627.git 51861, 51526
-* 14:30 - 16:00 (ISEL - G.0.08) - 52534
+* 14:30 - 16:00 (ISEL - G.0.08) - 52534, 52733, 51838 - https://github.com/Felgas0/pdm-2627-droid-mentor
 
 ## Monday, 2027-01-11
 * 09:30 - 11:00 (ISEL - G.0.08) - https://github.com/ceciliaamarino/LEIC52D-PDM-G14.git - 51511, 52529
@@ -29,7 +29,7 @@
 ## Tuesday, 2027-01-19
 * 09:30 - 11:00 (ISEL - G.0.08) - 52837, 52491, 52492 https://github.com/iimchicoisel/isel-leic-pdm-2627
 * 11:00 - 12:30 (ISEL - G.0.08) - 52470, 52588, 53164 https://github.com/Alcaidee/DroidMentor-da-Temu
-* 14:30 - 16:00 (ISEL - G.0.08) - available, edit with repository URL and student numbers.
+* 14:30 - 16:00 (ISEL - G.0.08) - 51773, 51590, 51746 https://github.com/vascogarcia2611/droidmentor-pdm.git
 
 ## Tuesday, 2027-01-20
 * 09:30 - 11:00 (ISEL - G.0.08) - 52721 52796, https://github.com/Mag4Th4Go4t/DroidMentor_16
