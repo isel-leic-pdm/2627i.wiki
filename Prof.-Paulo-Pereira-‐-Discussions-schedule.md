@@ -48,5 +48,5 @@
 * 16:00 - 17:30 (ISEL - G.0.08) - 52675, 52815, 52814 - https://github.com/MoisesPortugal/PDM-LEIC51D-ASSIGNMENT.git
 
 ## Tuesday, 2027-01-26
-* 09:30 - 11:00 (ISEL - G.0.08) - 51865 - https://github.com/JoaoPedro-Martins/PDM-G15.git
-* 11:00 - 12:30 (ISEL - G.0.08) - 53127
+* 09:30 - 11:00 (ISEL - G.0.08) - 53127
+* 11:00 - 12:30 (ISEL - G.0.08) - 51865 - https://github.com/JoaoPedro-Martins/PDM-G15.git
